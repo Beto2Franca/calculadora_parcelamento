@@ -19,21 +19,23 @@
 
     <main>
 
-        <section>
+        <section class="container">
 
             <form>
                 <fieldset>
                     <h2>Simule suas Parcelas</h2>
-                    <label for="valor">Valor do Produto (R$):</label>
-                    <input type="number" name="num" id="inum" placeholder="Ex. 1000.00" min="0">
+                    <div class="boxform01">
+                        <label for="valor">Valor do Produto (R$):</label>
+                        <input type="number" name="num" id="inum" placeholder="Ex. 1000.00" min="0">
+                    </div>
                 </fieldset>
-                <fieldset>
+                <fieldset class="boxform02">
                     <label for="parcela">Numero de Parcelas:</label>
-                    <input type="number" name="" id="parcela" min="1" max="24">
+                    <input type="number" name="" id="parcela" min="1" max="24" placeholder="Ex. 3">
                     <small>Máximo de 24 parcelas</small>
                 </fieldset>
 
-                <input type="button" value="Calcular Parcelas">
+                <input class="button" type="button" value="Calcular Parcelas">
 
                 <section class="resultado">
                     <h3>Resultado</h3>
@@ -44,7 +46,7 @@
 
         </section>
 
-        <section id="card info">
+        <section id="cardInfo">
             <h2>Como funciona o Cálculo?</h2>
             <p>Esta calculadora foi desenvolvida para ajudar você à entender melhorar
                 as condições de parcelamento:
