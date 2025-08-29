@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Financeira de Parcelamento</title>
+</head>
+<body>
+
+    <header>
+        <p></p>
+        <h1>CálculoFácil</h1>
+        <p>Calculadora de parcelamento</p>
+    </header>
+
+    <main>
+
+        <section>
+
+            <form>
+                <fieldset>
+                    <h2>Simule suas Parcelas</h2>
+                    <label for="valor">Valor do Produto (R$):</label>
+                    <input type="number" name="num" id="inum" placeholder="Ex. 1000.00" min="0">
+                </fieldset>
+                <fieldset>
+                    <label for="parcela">Numero de Parcelas:</label>
+                    <input type="number" name="" id="parcela" min="1" max="24">
+                    <small>Máximo de 24 parcelas</small>
+                </fieldset>
+
+                <input type="button" value="Calcular Parcelas">
+
+                <section class="resultado">
+                    <h3>Resultado</h3>
+                    <div class="result" id="res">Informe os dados acima para calcular suas parcelas.</div>
+                </section>
+
+            </form>
+
+        </section>
+
+        <section id="card info">
+            <h2>Como funciona o Cálculo?</h2>
+            <p>Esta calculadora foi desenvolvida para ajudar você à entender melhorar
+                as condições de parcelamento:
+            </p>
+
+            <ol>
+                <li>
+                    <strong>Até 5x:</strong>
+                    <p>Parcelamento sem juros</p>
+                </li>
+                <li>
+                    <strong>6x ou mais:</strong>
+                    <p>Acréscimo de 5% de juros no valor total</p>
+                </li>
+
+                <li>
+                    <p>O sistema valida os dados antes de calcular</p>
+                </li>
+
+                <li>
+                    <p>Desenvolvido com JavaScript puro</p>
+                  </li>
+               
+            </ol>
+
+            <p>Esta calculadora faz parte de um projeto acadêmico de <strong>
+                Análise e
+                    Desenvolvimento de Sistemos
+            </strong>.</p>
+
+        </section>
+    </main>
+</body>
+</html>
